@@ -1643,7 +1643,7 @@ specifiers:
     source: Engine/Source/Editor/UMGEditor/Private/WidgetBlueprintEditorUtils.cpp
     position: meta
     comment: |
-      Allows C++ code to access `UWidget` variables defined in `UUserWidget` Blueprint. If that makes no sense, [check out this tutorial](https://benui.ca/unreal/ui-bindwidget/)
+      Allows C++ code to access `UWidget` variables defined in `UUserWidget` Blueprint. If that makes no sense, [check out this tutorial](https://unreal-garden.com/docs/uproperty/#bindwidget)
   
       Technically what happens is widgets within the UserWidget Blueprint's widget tree are bound to matching `UPROPERTY(meta=(BindWidget))` variables. See `UWidgetBlueprintGeneratedClass::InitializeBindingsStatic` for the gory details.
     type: flag
@@ -1669,7 +1669,7 @@ specifiers:
         UPROPERTY(meta=(BindWidgetOptional))
         UImage* CharacterPortrait;
     links:
-      - [ "Tutorial", "https://benui.ca/unreal/ui-bindwidget/" ]
+      - [ "Tutorial", "https://unreal-garden.com/docs/uproperty/#bindwidget" ]
   - name: BindWidgetAnim
     group: UMG
     source: Engine/Source/Editor/UMGEditor/Private/WidgetBlueprintEditorUtils.cpp
@@ -1687,7 +1687,7 @@ specifiers:
         UPROPERTY(meta=(BindWidgetAnim))
         UWidgetAnimation* RevealWindow;
     links:
-      - [ "Tutorial", "https://benui.ca/unreal/ui-animations-from-cpp/" ]
+      - [ "Tutorial", "https://unreal-garden.com/tutorials/ui-animations-from-cpp/" ]
   - name: BindWidgetAnimOptional
     group: UMG
     source: Engine/Source/Editor/UMGEditor/Private/WidgetBlueprintEditorUtils.cpp
@@ -1702,7 +1702,7 @@ specifiers:
         UPROPERTY(meta=(BindWidgetAnimOptional))
         UWidgetAnimation* RevealWindow;
     links:
-      - [ "https://benui.ca/unreal/ui-animations-from-cpp/" ]
+      - [ "https://unreal-garden.com/tutorials/ui-animations-from-cpp/" ]
   - name: DesignerRebuild
     group: UMG
     position: meta
@@ -2196,9 +2196,9 @@ specifiers:
     comment:
       Makes a variable animate-able on timelines. Works for any kind of timeline, including in UMG.
   
-      For a more detailed example [check out this tutorial](https://benui.ca/unreal/ui-animation/#exposing-new-properties-to-animation).
+      For a more detailed example [check out this tutorial](https://unreal-garden.com/tutorials/ui-animation/).
     links:
-      - [ "Tutorial", "https://benui.ca/unreal/ui-animation/#exposing-new-properties-to-animation" ]
+      - [ "Tutorial", "https://unreal-garden.com/tutorials/ui-animation/" ]
     samples:
       - |
         UPROPERTY(EditAnywhere, Interp)
@@ -2486,7 +2486,7 @@ specifiers:
     comment: |
       Allows a drop-down for selecting functions.
       
-      For info on how this works check out [Choosing Functions in Editor](https://benui.ca/unreal/choosing-function-in-editor/).
+      For info on how this works check out [Choosing Functions in Editor](https://unreal-garden.com/tutorials/choosing-function-in-editor/).
     related: [ AllowFunctionLibraries, PrototypeFunction, DefaultBindingName ]
     images: [ /uproperty/function-reference.webp ]
     samples:
